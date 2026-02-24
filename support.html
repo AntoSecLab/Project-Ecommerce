@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contactez ElectroPro pour toute question sur nos outils électriques. Support client disponible du lundi au vendredi. form-control de contact accessible."
+    />
+    <title>Contact - ElectroPro</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body id="top">
+   
+    <!-- Menu -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-primary"
+      id="main-navigation">
+      <div class="container">
+        <div class="navbar-brand">
+          <i class="bi bi-tools" ></i> ElectroPro
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon" ></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown"
+                data-bs-toggle="dropdown">
+                Nos Outils
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="/categories/perceuses.html">
+                    <img
+                      src="../images/categories/perceuse-a-main.png"
+                      alt="Icône perceuse"
+                      width="16"
+                      height="16"
+                      
+                    />
+                    Perceuses
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="/categories/scies.html">
+                    <img
+                      src="../images/categories/scie-circulaire.png"
+                      alt="Icône scie"
+                      width="16"
+                      height="16"
+                      
+                    />
+                    Scies
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="/categories/ponceuses.html">
+                    <img
+                      src="../images/categories/ponceuse.png"
+                      alt="Icône ponceuse"
+                      width="16"
+                      height="16"
+                      
+                    />
+                    Ponceuses
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="/categories/meuleuses.html">
+                    <img
+                      src="../images/categories/meuleuse-dangle.png"
+                      alt="Icône meuleuse"
+                      width="16"
+                      height="16"
+                      
+                    />
+                    Meuleuses
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="support.html"
+                >Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contenu -->
+    <main id="main-content" class="container mt-4">
+      <!-- Titre -->
+      <header class="text-center mb-4">
+        <h1>
+          <i class="bi bi-envelope" ></i> Nous Contacter
+        </h1>
+      </header>
+
+      <!-- Informations de contact -->
+      <section class="row mb-5">     
+        <div class="col-md-4">
+          <article class="capsule-contact">
+            <i
+              class="bi bi-telephone"
+              style="font-size: 3rem; color: blue"
+              
+            ></i>
+            <h3 class="h4">Téléphone</h3>
+            <p>
+              <strong> <a href="tel:0123456789">01 23 45 67 89</a></strong>
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="capsule-contact">
+            <i
+              class="bi bi-envelope"
+              style="font-size: 3rem; color: green"
+              
+            ></i>
+            <h3 class="h4">Email</h3>
+            <p>
+              <strong>
+                <a href="mailto:contact@electropro.fr"
+                  >contact@electropro.fr</a
+                ></strong
+              >
+            </p>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="capsule-contact">
+            <i
+              class="bi bi-geo-alt"
+              style="font-size: 3rem; color: red"
+              
+            ></i>
+
+            <h3 class="h4">Adresse</h3>
+            <address>
+              <p>
+                <strong>123 Rue des Outils<br />75001 Paris</strong>
+              </p>
+            </address>
+          </article>
+        </div>
+      </section>
+
+      <!-- form-control de contact -->
+      <section
+        id="mecontacter"
+        class="row">
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input
+            type="hidden"
+            name="access_key"
+            value="97e2a78c-bb2f-4887-9c6d-257d5c999c26"
+          />
+          <input
+            type="hidden"
+            name="redirect"
+            value="http://127.0.0.1:3000/redirection.html"
+          />
+
+          <div class="col-lg-8 mx-auto">
+            <div class="contact-form">
+              <h2 id="contact-form-title" class="text-center mb-4">
+                Formulaire de Contact
+              </h2>
+
+              <form>
+                <fieldset class="row">
+                  <div class="col-md-6 mb-3">
+                    <label for="nom" class="form-label">Votre nom *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="nom"
+                      name="nom"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label for="nom" class="form-label">Votre prénom *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="prenom"
+                      name="prenom"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label for="email" class="form-label">Votre email *</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label for="telephone" class="form-label">Téléphone</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="telephone"
+                      name="telephone"
+                    />
+                  </div>
+                </fieldset>
+
+                <div class="mb-3">
+                  <label for="message" class="form-label"
+                    >Votre message *</label
+                  >
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required>
+                  </textarea>
+                </div>
+
+                <fieldset class="mb-3">
+                  <div class="form-check">
+                    <input
+                      type="checkbox"
+                      id="conditions"
+                      name="conditions"
+                      class="form-check-input"
+                      required
+                    />
+
+                    <label for="conditions" class="form-check-label">
+                      J'accepte que mes données soient utilisées pour répondre à
+                      ma demande *
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="text-center">
+                  <button
+                    type="submit"
+                    class="btn-vers btn-lg">
+                    <i class="bi bi-send"></i> Envoyer le
+                    message
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Nos Horaires -->
+      <section class="row mt-5">
+        <div class="nos-horaires">
+          <div class="col-md-4">
+            <h3><i class="bi bi-clock" ></i> Nos Horaires</h3>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">Jour</th>
+                  <th class="text-right" scope="col">Horaires</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Lundi - Vendredi</strong></td>
+                  <td class="text-right">9h00 - 18h00</td>
+                </tr>
+                <tr>
+                  <td><strong>Samedi</strong></td>
+                  <td class="text-right">9h00 - 12h00</td>
+                </tr>
+                <tr>
+                  <td><strong>Dimanche</strong></td>
+                  <td class="text-right">Fermé</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>ElectroPro</h5>
+            <p>Votre boutique d'outillage électrique depuis 2020</p>
+          </div>
+          <div class="col-md-3">
+            <h6>Liens utiles</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="index.html" class="text-white">Accueil</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h6>Contact</h6>
+            <address>
+              <p>
+                Email&nbsp;:&nbsp;<a>contact@electropro.fr</a>
+                <br />Téléphone&nbsp;:&nbsp;<a>01 23 45 67 89</a>
+              </p>
+            </address>
+          </div>
+        </div>
+        <hr />
+        <div class="text-center">
+          <p>&copy; 2024 ElectroPro - Tous droits réservés</p>
+        </div>
+      </div>
+      <!-- Bouton retour en haut -->
+      <a href="#top" class="brh">
+        <i class="bi bi-arrow-up"></i>
+      </a>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
